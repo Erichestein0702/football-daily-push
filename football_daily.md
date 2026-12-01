@@ -1,77 +1,47 @@
-# ⚽ 足球日报 · 2026年11月30日
+# ⚽ 足球日报 · 2026年12月01日
 
-> 生成时间：2026-11-30 12:58:47（北京时间） · 数据源：ESPN
+> 生成时间：2026-12-01 20:53:07（北京时间） · 数据源：ESPN
 
 ## 📊 昨日赛果
 
 ### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
 
-- Ipswich Town **2 - 2** Aston Villa
-- ⭐ Everton **1 - 1** Liverpool  <sub>· 利物浦</sub>
-- Brighton & Hove Albion **0 - 1** Newcastle United
-- Crystal Palace **2 - 3** Hull City
-- Fulham **1 - 2** AFC Bournemouth
-- ⭐ Sunderland **0 - 2** Tottenham Hotspur  <sub>· 热刺</sub>
+- ⭐ Arsenal **2 - 2** Manchester City  <sub>· 阿森纳</sub>
 
 ### 🇪🇸 西甲
 
-- ⭐ Elche **2 - 3** Atlético Madrid  <sub>· 马竞</sub>
-- ⭐ Real Madrid **1 - 2** Alavés  <sub>· 皇马</sub>
-- Valencia **1 - 1** Osasuna
-- ⭐ Deportivo **1 - 5** Barcelona  <sub>· 巴萨</sub>
+- Celta Vigo **1 - 2** Villarreal
+- Real Sociedad **2 - 4** Sevilla
 
 ### 🇩🇪 德甲
 
-- VfB Stuttgart **2 - 2** Eintracht Frankfurt
-- SC Freiburg **2 - 2** RB Leipzig
+- TSG Hoffenheim **0 - 4** FC Augsburg
+- ⭐ Borussia Dortmund **1 - 2** Bayer Leverkusen  <sub>· 多特</sub>
 
 ### 🇮🇹 意甲
 
-- Torino **1 - 2** Lazio
-- ⭐ Internazionale **4 - 0** Genoa  <sub>· 国米</sub>
-- Udinese **1 - 0** Fiorentina
-- Sassuolo **0 - 0** Napoli
+- AS Roma **4 - 0** Monza
+- ⭐ Como **3 - 0** Juventus  <sub>· 尤文</sub>
 
 ### 🇫🇷 法甲
 
-- Angers **2 - 5** Lens
-- Le Havre AC **1 - 3** Strasbourg
-- Le Mans **2 - 1** Lille
-- Nice **4 - 1** Troyes
-- Paris Saint-Germain **2 - 0** Lorient
-- AJ Auxerre **0 - 2** Marseille
+- Toulouse **3 - 2** Stade Rennais
+- Lyon **1 - 3** AS Monaco
 
 ## 📅 今日赛程
 
-### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
-
-- ⭐ 11-30 00:30 Arsenal **2 - 2** Manchester City <sub>· 完场</sub>
-
 ### 🇪🇸 西甲
 
-- 11-30 01:30 Celta Vigo **1 - 2** Villarreal <sub>· 完场</sub>
-- 11-30 04:00 Real Sociedad **2 - 4** Sevilla <sub>· 完场</sub>
-
-### 🇩🇪 德甲
-
-- 11-30 00:30 TSG Hoffenheim **0 - 4** FC Augsburg <sub>· 完场</sub>
-- ⭐ 11-30 02:30 Borussia Dortmund **1 - 2** Bayer Leverkusen <sub>· 完场</sub>
+- 12-01 04:00 Espanyol **0 - 0** Getafe <sub>· 完场</sub>
 
 ### 🇮🇹 意甲
 
-- 11-30 01:00 AS Roma **4 - 0** Monza <sub>· 完场</sub>
-- ⭐ 11-30 03:45 Como **3 - 0** Juventus <sub>· 完场</sub>
-
-### 🇫🇷 法甲
-
-- 11-30 00:15 Toulouse **3 - 2** Stade Rennais <sub>· 完场</sub>
-- 11-30 03:45 Lyon **1 - 3** AS Monaco <sub>· 完场</sub>
+- 12-01 01:30 Lecce **1 - 2** Atalanta <sub>· 完场</sub>
+- ⭐ 12-01 03:45 Cagliari **0 - 1** AC Milan <sub>· 完场</sub>
 
 ## ⭐ 重点球队
 
-- 11-30 00:30 Arsenal vs Manchester City <sub>· 阿森纳/曼城</sub>
-- 11-30 02:30 Borussia Dortmund vs Bayer Leverkusen <sub>· 多特</sub>
-- 11-30 03:45 Como vs Juventus <sub>· 尤文</sub>
+- 12-01 03:45 Cagliari vs AC Milan <sub>· 米兰</sub>
 
 ---
 
