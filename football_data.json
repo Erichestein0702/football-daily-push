@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T20:53:07.156148+08:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T03:01:41.950292+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -12,19 +12,130 @@
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "matches": [
         {
-          "home": "Arsenal",
-          "away": "Manchester City",
-          "kickoff_utc": "2026-11-29T16:30:00+00:00",
-          "kickoff_bjt": "2026-11-30T00:30:00+08:00",
+          "home": "Coventry City",
+          "away": "Ipswich Town",
+          "kickoff_utc": "2026-12-01T20:00:00+00:00",
+          "kickoff_bjt": "2026-12-02T04:00:00+08:00",
           "status": "STATUS_FULL_TIME",
           "status_text": "完场",
           "completed": true,
           "home_score": "2",
-          "away_score": "2",
+          "away_score": "0",
+          "winner": "home",
+          "starred": []
+        },
+        {
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "kickoff_utc": "2026-12-02T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-03T03:30:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
           "winner": "",
           "starred": [
-            "阿森纳",
+            "切尔西"
+          ]
+        },
+        {
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "kickoff_utc": "2026-12-02T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-03T03:30:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": []
+        },
+        {
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "kickoff_utc": "2026-12-02T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-03T03:30:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": [
+            "利物浦"
+          ]
+        },
+        {
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "kickoff_utc": "2026-12-02T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-03T03:30:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": [
             "曼城"
+          ]
+        },
+        {
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "kickoff_utc": "2026-12-02T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-03T04:15:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": []
+        },
+        {
+          "home": "Aston Villa",
+          "away": "Everton",
+          "kickoff_utc": "2026-12-02T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-03T04:15:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": []
+        },
+        {
+          "home": "Brentford",
+          "away": "Arsenal",
+          "kickoff_utc": "2026-12-02T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-03T04:15:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": [
+            "阿森纳"
+          ]
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "kickoff_utc": "2026-12-02T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-03T04:15:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": [
+            "曼联"
           ]
         }
       ]
@@ -36,43 +147,35 @@
       "flag": "🇪🇸",
       "matches": [
         {
-          "home": "Celta Vigo",
-          "away": "Villarreal",
-          "kickoff_utc": "2026-11-29T17:30:00+00:00",
-          "kickoff_bjt": "2026-11-30T01:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "2",
-          "winner": "away",
-          "starred": []
-        },
-        {
           "home": "Real Sociedad",
-          "away": "Sevilla",
-          "kickoff_utc": "2026-11-29T20:00:00+00:00",
-          "kickoff_bjt": "2026-11-30T04:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "2",
-          "away_score": "4",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Espanyol",
-          "away": "Getafe",
-          "kickoff_utc": "2026-11-30T20:00:00+00:00",
-          "kickoff_bjt": "2026-12-01T04:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
+          "away": "Real Madrid",
+          "kickoff_utc": "2026-12-02T18:00:00+00:00",
+          "kickoff_bjt": "2026-12-03T02:00:00+08:00",
+          "status": "STATUS_HALFTIME",
+          "status_text": "中场",
+          "completed": false,
           "home_score": "0",
           "away_score": "0",
           "winner": "",
-          "starred": []
+          "starred": [
+            "皇马"
+          ]
+        },
+        {
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "kickoff_utc": "2026-12-02T20:30:00+00:00",
+          "kickoff_bjt": "2026-12-03T04:30:00+08:00",
+          "status": "STATUS_SCHEDULED",
+          "status_text": "未开始",
+          "completed": false,
+          "home_score": "0",
+          "away_score": "0",
+          "winner": "",
+          "starred": [
+            "巴萨",
+            "马竞"
+          ]
         }
       ]
     },
@@ -81,134 +184,21 @@
       "name": "德甲",
       "name_en": "Bundesliga",
       "flag": "🇩🇪",
-      "matches": [
-        {
-          "home": "TSG Hoffenheim",
-          "away": "FC Augsburg",
-          "kickoff_utc": "2026-11-29T16:30:00+00:00",
-          "kickoff_bjt": "2026-11-30T00:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "4",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Borussia Dortmund",
-          "away": "Bayer Leverkusen",
-          "kickoff_utc": "2026-11-29T18:30:00+00:00",
-          "kickoff_bjt": "2026-11-30T02:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "2",
-          "winner": "away",
-          "starred": [
-            "多特"
-          ]
-        }
-      ]
+      "matches": []
     },
     {
       "id": "ita.1",
       "name": "意甲",
       "name_en": "Serie A",
       "flag": "🇮🇹",
-      "matches": [
-        {
-          "home": "AS Roma",
-          "away": "Monza",
-          "kickoff_utc": "2026-11-29T17:00:00+00:00",
-          "kickoff_bjt": "2026-11-30T01:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "4",
-          "away_score": "0",
-          "winner": "home",
-          "starred": []
-        },
-        {
-          "home": "Como",
-          "away": "Juventus",
-          "kickoff_utc": "2026-11-29T19:45:00+00:00",
-          "kickoff_bjt": "2026-11-30T03:45:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "3",
-          "away_score": "0",
-          "winner": "home",
-          "starred": [
-            "尤文"
-          ]
-        },
-        {
-          "home": "Lecce",
-          "away": "Atalanta",
-          "kickoff_utc": "2026-11-30T17:30:00+00:00",
-          "kickoff_bjt": "2026-12-01T01:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "2",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Cagliari",
-          "away": "AC Milan",
-          "kickoff_utc": "2026-11-30T19:45:00+00:00",
-          "kickoff_bjt": "2026-12-01T03:45:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "1",
-          "winner": "away",
-          "starred": [
-            "米兰"
-          ]
-        }
-      ]
+      "matches": []
     },
     {
       "id": "fra.1",
       "name": "法甲",
       "name_en": "Ligue 1",
       "flag": "🇫🇷",
-      "matches": [
-        {
-          "home": "Toulouse",
-          "away": "Stade Rennais",
-          "kickoff_utc": "2026-11-29T16:15:00+00:00",
-          "kickoff_bjt": "2026-11-30T00:15:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "3",
-          "away_score": "2",
-          "winner": "home",
-          "starred": []
-        },
-        {
-          "home": "Lyon",
-          "away": "AS Monaco",
-          "kickoff_utc": "2026-11-29T19:45:00+00:00",
-          "kickoff_bjt": "2026-11-30T03:45:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "3",
-          "winner": "away",
-          "starred": []
-        }
-      ]
+      "matches": []
     },
     {
       "id": "uefa.champions",
