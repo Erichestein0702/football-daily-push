@@ -1,42 +1,37 @@
-# ⚽ 足球日报 · 2026年12月08日
+# ⚽ 足球日报 · 2026年12月09日
 
-> 生成时间：2026-12-08 16:56:30（北京时间） · 数据源：ESPN
+> 生成时间：2026-12-09 16:26:42（北京时间） · 数据源：ESPN
 
 ## 📊 昨日赛果
 
-### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
-
-- ⭐ Tottenham Hotspur **1 - 1** Arsenal  <sub>· 热刺</sub>
-
 ### 🇪🇸 西甲
 
-- Getafe **0 - 3** Valencia
-- ⭐ Atlético Madrid **5 - 6** Real Betis  <sub>· 马竞</sub>
-
-### 🇩🇪 德甲
-
-- SV Elversberg **5 - 2** VfB Stuttgart
+- Sevilla **6 - 1** Málaga
 
 ### 🇮🇹 意甲
 
-- ⭐ Juventus **4 - 0** Udinese  <sub>· 尤文</sub>
-- ⭐ AC Milan **1 - 0** Parma  <sub>· 米兰</sub>
-
-### 🇫🇷 法甲
-
-- Stade Rennais **4 - 3** Brest
-- Marseille **1 - 0** Nice
+- Venezia **2 - 1** Sassuolo
+- Fiorentina **3 - 1** Cagliari
 
 ## 📅 今日赛程
 
-### 🇪🇸 西甲
+### 🏆 欧冠
 
-- 12-08 04:00 Sevilla **6 - 1** Málaga <sub>· 完场</sub>
+- 12-09 01:45 Viking FK **3 - 2** Feyenoord Rotterdam <sub>· 完场</sub>
+- 12-09 01:45 Villarreal **4 - 2** Sabah FK <sub>· 完场</sub>
+- 12-09 04:00 AEK Athens **3 - 3** Galatasaray <sub>· 完场</sub>
+- 12-09 04:00 AS Roma **0 - 0** Sporting CP <sub>· 完场</sub>
+- 12-09 04:00 Aston Villa **1 - 1** Paris Saint-Germain <sub>· 完场</sub>
+- ⭐ 12-09 04:00 Barcelona **2 - 1** Manchester City <sub>· 完场</sub>
+- ⭐ 12-09 04:00 Bayern Munich **3 - 5** Slavia Prague <sub>· 完场</sub>
+- ⭐ 12-09 04:00 Manchester United **1 - 1** RB Leipzig <sub>· 完场</sub>
+- 12-09 04:00 Napoli **2 - 1** Club Brugge <sub>· 完场</sub>
 
-### 🇮🇹 意甲
+## ⭐ 重点球队
 
-- 12-08 01:30 Venezia **2 - 1** Sassuolo <sub>· 完场</sub>
-- 12-08 03:45 Fiorentina **3 - 1** Cagliari <sub>· 完场</sub>
+- 12-09 04:00 Barcelona vs Manchester City <sub>· 巴萨/曼城</sub>
+- 12-09 04:00 Bayern Munich vs Slavia Prague <sub>· 拜仁</sub>
+- 12-09 04:00 Manchester United vs RB Leipzig <sub>· 曼联</sub>
 
 ---
 
