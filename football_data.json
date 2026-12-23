@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:46:08.360216+08:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:56:47.043380+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -11,22 +11,6 @@
       "name_en": "Premier League",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "matches": [
-        {
-          "home": "Arsenal",
-          "away": "Manchester United",
-          "kickoff_utc": "2026-12-20T16:30:00+00:00",
-          "kickoff_bjt": "2026-12-21T00:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "3",
-          "away_score": "2",
-          "winner": "home",
-          "starred": [
-            "阿森纳",
-            "曼联"
-          ]
-        },
         {
           "home": "Chelsea",
           "away": "Aston Villa",
@@ -51,47 +35,6 @@
       "flag": "🇪🇸",
       "matches": [
         {
-          "home": "Alavés",
-          "away": "Elche",
-          "kickoff_utc": "2026-12-20T17:30:00+00:00",
-          "kickoff_bjt": "2026-12-21T01:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "2",
-          "away_score": "0",
-          "winner": "home",
-          "starred": []
-        },
-        {
-          "home": "Getafe",
-          "away": "Levante",
-          "kickoff_utc": "2026-12-20T17:30:00+00:00",
-          "kickoff_bjt": "2026-12-21T01:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "0",
-          "winner": "home",
-          "starred": []
-        },
-        {
-          "home": "Deportivo",
-          "away": "Real Madrid",
-          "kickoff_utc": "2026-12-20T20:00:00+00:00",
-          "kickoff_bjt": "2026-12-21T04:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "3",
-          "winner": "away",
-          "starred": [
-            "皇马"
-          ]
-        },
-        {
           "home": "Athletic Club",
           "away": "Real Betis",
           "kickoff_utc": "2026-12-21T20:00:00+00:00",
@@ -111,68 +54,14 @@
       "name": "德甲",
       "name_en": "Bundesliga",
       "flag": "🇩🇪",
-      "matches": [
-        {
-          "home": "1. FC Union Berlin",
-          "away": "TSG Hoffenheim",
-          "kickoff_utc": "2026-12-20T16:30:00+00:00",
-          "kickoff_bjt": "2026-12-21T00:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "5",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Schalke 04",
-          "away": "Borussia Mönchengladbach",
-          "kickoff_utc": "2026-12-20T18:30:00+00:00",
-          "kickoff_bjt": "2026-12-21T02:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "2",
-          "away_score": "1",
-          "winner": "home",
-          "starred": []
-        }
-      ]
+      "matches": []
     },
     {
       "id": "ita.1",
       "name": "意甲",
       "name_en": "Serie A",
       "flag": "🇮🇹",
-      "matches": [
-        {
-          "home": "Genoa",
-          "away": "Udinese",
-          "kickoff_utc": "2026-12-20T17:00:00+00:00",
-          "kickoff_bjt": "2026-12-21T01:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "2",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Atalanta",
-          "away": "Napoli",
-          "kickoff_utc": "2026-12-20T19:45:00+00:00",
-          "kickoff_bjt": "2026-12-21T03:45:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "2",
-          "away_score": "2",
-          "winner": "",
-          "starred": []
-        }
-      ]
+      "matches": []
     },
     {
       "id": "fra.1",
