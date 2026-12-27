@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:44:50.401217+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T11:17:46.991196+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -16,12 +16,12 @@
           "away": "Leeds United",
           "kickoff_utc": "2026-12-26T12:30:00+00:00",
           "kickoff_bjt": "2026-12-26T20:30:00+08:00",
-          "status": "STATUS_SCHEDULED",
-          "status_text": "未开始",
-          "completed": false,
-          "home_score": "0",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "2",
           "away_score": "0",
-          "winner": "",
+          "winner": "home",
           "starred": []
         },
         {
@@ -29,12 +29,12 @@
           "away": "Sunderland",
           "kickoff_utc": "2026-12-26T15:00:00+00:00",
           "kickoff_bjt": "2026-12-26T23:00:00+08:00",
-          "status": "STATUS_SCHEDULED",
-          "status_text": "未开始",
-          "completed": false,
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
           "home_score": "0",
-          "away_score": "0",
-          "winner": "",
+          "away_score": "2",
+          "winner": "away",
           "starred": []
         },
         {
@@ -42,12 +42,12 @@
           "away": "Brighton & Hove Albion",
           "kickoff_utc": "2026-12-26T15:00:00+00:00",
           "kickoff_bjt": "2026-12-26T23:00:00+08:00",
-          "status": "STATUS_SCHEDULED",
-          "status_text": "未开始",
-          "completed": false,
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
           "home_score": "0",
-          "away_score": "0",
-          "winner": "",
+          "away_score": "4",
+          "winner": "away",
           "starred": []
         },
         {
@@ -55,9 +55,9 @@
           "away": "Brentford",
           "kickoff_utc": "2026-12-26T15:00:00+00:00",
           "kickoff_bjt": "2026-12-26T23:00:00+08:00",
-          "status": "STATUS_SCHEDULED",
-          "status_text": "未开始",
-          "completed": false,
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
           "home_score": "0",
           "away_score": "0",
           "winner": "",
@@ -68,6 +68,51 @@
           "away": "AFC Bournemouth",
           "kickoff_utc": "2026-12-26T15:00:00+00:00",
           "kickoff_bjt": "2026-12-26T23:00:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "1",
+          "away_score": "0",
+          "winner": "home",
+          "starred": [
+            "热刺"
+          ]
+        },
+        {
+          "home": "Hull City",
+          "away": "Liverpool",
+          "kickoff_utc": "2026-12-26T17:30:00+00:00",
+          "kickoff_bjt": "2026-12-27T01:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "1",
+          "away_score": "1",
+          "winner": "",
+          "starred": [
+            "利物浦"
+          ]
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Manchester City",
+          "kickoff_utc": "2026-12-26T20:00:00+00:00",
+          "kickoff_bjt": "2026-12-27T04:00:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "1",
+          "away_score": "2",
+          "winner": "away",
+          "starred": [
+            "曼城"
+          ]
+        },
+        {
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "kickoff_utc": "2026-12-27T14:00:00+00:00",
+          "kickoff_bjt": "2026-12-27T22:00:00+08:00",
           "status": "STATUS_SCHEDULED",
           "status_text": "未开始",
           "completed": false,
@@ -75,7 +120,7 @@
           "away_score": "0",
           "winner": "",
           "starred": [
-            "热刺"
+            "切尔西"
           ]
         }
       ]

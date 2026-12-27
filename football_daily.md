@@ -1,24 +1,30 @@
-# ⚽ 足球日报 · 2026年12月26日
+# ⚽ 足球日报 · 2026年12月27日
 
-> 生成时间：2026-12-26 11:44:50（北京时间） · 数据源：ESPN
+> 生成时间：2026-12-27 11:17:46（北京时间） · 数据源：ESPN
 
 ## 📊 昨日赛果
 
-_昨日无已完场赛事_
+### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
+
+- Aston Villa **2 - 0** Leeds United
+- Everton **0 - 2** Sunderland
+- Fulham **0 - 4** Brighton & Hove Albion
+- Ipswich Town **0 - 0** Brentford
+- ⭐ Tottenham Hotspur **1 - 0** AFC Bournemouth  <sub>· 热刺</sub>
 
 ## 📅 今日赛程
 
 ### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
 
-- 12-26 20:30 Aston Villa vs Leeds United <sub>· 未开始</sub>
-- 12-26 23:00 Everton vs Sunderland <sub>· 未开始</sub>
-- 12-26 23:00 Fulham vs Brighton & Hove Albion <sub>· 未开始</sub>
-- 12-26 23:00 Ipswich Town vs Brentford <sub>· 未开始</sub>
-- ⭐ 12-26 23:00 Tottenham Hotspur vs AFC Bournemouth <sub>· 未开始</sub>
+- ⭐ 12-27 01:30 Hull City **1 - 1** Liverpool <sub>· 完场</sub>
+- ⭐ 12-27 04:00 Newcastle United **1 - 2** Manchester City <sub>· 完场</sub>
+- ⭐ 12-27 22:00 Coventry City vs Chelsea <sub>· 未开始</sub>
 
 ## ⭐ 重点球队
 
-- 12-26 23:00 Tottenham Hotspur vs AFC Bournemouth <sub>· 热刺</sub>
+- 12-27 01:30 Hull City vs Liverpool <sub>· 利物浦</sub>
+- 12-27 04:00 Newcastle United vs Manchester City <sub>· 曼城</sub>
+- 12-27 22:00 Coventry City vs Chelsea <sub>· 切尔西</sub>
 
 ---
 
