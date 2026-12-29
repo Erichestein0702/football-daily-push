@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T11:49:06.563125+08:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:13:32.905088+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -11,51 +11,6 @@
       "name_en": "Premier League",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "matches": [
-        {
-          "home": "Hull City",
-          "away": "Liverpool",
-          "kickoff_utc": "2026-12-26T17:30:00+00:00",
-          "kickoff_bjt": "2026-12-27T01:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "1",
-          "winner": "",
-          "starred": [
-            "利物浦"
-          ]
-        },
-        {
-          "home": "Newcastle United",
-          "away": "Manchester City",
-          "kickoff_utc": "2026-12-26T20:00:00+00:00",
-          "kickoff_bjt": "2026-12-27T04:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "2",
-          "winner": "away",
-          "starred": [
-            "曼城"
-          ]
-        },
-        {
-          "home": "Coventry City",
-          "away": "Chelsea",
-          "kickoff_utc": "2026-12-27T14:00:00+00:00",
-          "kickoff_bjt": "2026-12-27T22:00:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "3",
-          "winner": "away",
-          "starred": [
-            "切尔西"
-          ]
-        },
         {
           "home": "Manchester United",
           "away": "Nottingham Forest",
