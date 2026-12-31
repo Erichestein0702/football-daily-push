@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:01:35.188357+08:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:13:41.062982+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -52,6 +52,105 @@
           "winner": "",
           "starred": [
             "曼城"
+          ]
+        },
+        {
+          "home": "Coventry City",
+          "away": "Brentford",
+          "kickoff_utc": "2026-12-30T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-31T03:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "1",
+          "away_score": "3",
+          "winner": "away",
+          "starred": []
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "kickoff_utc": "2026-12-30T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-31T03:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "0",
+          "away_score": "2",
+          "winner": "away",
+          "starred": []
+        },
+        {
+          "home": "Fulham",
+          "away": "Arsenal",
+          "kickoff_utc": "2026-12-30T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-31T03:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "1",
+          "away_score": "2",
+          "winner": "away",
+          "starred": [
+            "阿森纳"
+          ]
+        },
+        {
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "kickoff_utc": "2026-12-30T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-31T03:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "2",
+          "away_score": "0",
+          "winner": "home",
+          "starred": [
+            "曼联"
+          ]
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Nottingham Forest",
+          "kickoff_utc": "2026-12-30T19:30:00+00:00",
+          "kickoff_bjt": "2026-12-31T03:30:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "2",
+          "away_score": "2",
+          "winner": "",
+          "starred": []
+        },
+        {
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "kickoff_utc": "2026-12-30T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-31T04:15:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "2",
+          "away_score": "5",
+          "winner": "away",
+          "starred": [
+            "利物浦"
+          ]
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "kickoff_utc": "2026-12-30T20:15:00+00:00",
+          "kickoff_bjt": "2026-12-31T04:15:00+08:00",
+          "status": "STATUS_FULL_TIME",
+          "status_text": "完场",
+          "completed": true,
+          "home_score": "0",
+          "away_score": "4",
+          "winner": "away",
+          "starred": [
+            "切尔西"
           ]
         }
       ]
