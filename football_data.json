@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:13:41.062982+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:32:00.620042+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "source": "ESPN Scoreboard API",
   "errors": [],
@@ -11,49 +11,6 @@
       "name_en": "Premier League",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "matches": [
-        {
-          "home": "Hull City",
-          "away": "Leeds United",
-          "kickoff_utc": "2026-12-29T19:30:00+00:00",
-          "kickoff_bjt": "2026-12-30T03:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "5",
-          "winner": "away",
-          "starred": []
-        },
-        {
-          "home": "Tottenham Hotspur",
-          "away": "Brighton & Hove Albion",
-          "kickoff_utc": "2026-12-29T19:30:00+00:00",
-          "kickoff_bjt": "2026-12-30T03:30:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "1",
-          "away_score": "1",
-          "winner": "",
-          "starred": [
-            "热刺"
-          ]
-        },
-        {
-          "home": "Everton",
-          "away": "Manchester City",
-          "kickoff_utc": "2026-12-29T20:15:00+00:00",
-          "kickoff_bjt": "2026-12-30T04:15:00+08:00",
-          "status": "STATUS_FULL_TIME",
-          "status_text": "完场",
-          "completed": true,
-          "home_score": "0",
-          "away_score": "0",
-          "winner": "",
-          "starred": [
-            "曼城"
-          ]
-        },
         {
           "home": "Coventry City",
           "away": "Brentford",
