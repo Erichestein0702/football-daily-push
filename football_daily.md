@@ -1,22 +1,40 @@
-# ⚽ 足球日报 · 2027年01月01日
+# ⚽ 足球日报 · 2027年01月02日
 
-> 生成时间：2027-01-01 12:32:00（北京时间） · 数据源：ESPN
+> 生成时间：2027-01-02 11:58:20（北京时间） · 数据源：ESPN
 
 ## 📊 昨日赛果
 
-### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
-
-- Coventry City **1 - 3** Brentford
-- Crystal Palace **0 - 2** AFC Bournemouth
-- ⭐ Fulham **1 - 2** Arsenal  <sub>· 阿森纳</sub>
-- ⭐ Manchester United **2 - 0** Sunderland  <sub>· 曼联</sub>
-- Newcastle United **2 - 2** Nottingham Forest
-- ⭐ Aston Villa **2 - 5** Liverpool  <sub>· 利物浦</sub>
-- ⭐ Ipswich Town **0 - 4** Chelsea  <sub>· 切尔西</sub>
+_昨日无已完场赛事_
 
 ## 📅 今日赛程
 
-_今日无赛事安排_
+### 🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超
+
+- 01-02 04:00 Leeds United **3 - 1** Everton <sub>· 完场</sub>
+- ⭐ 01-02 20:30 Brighton & Hove Albion vs Manchester United <sub>· 未开始</sub>
+- ⭐ 01-02 23:00 Arsenal vs Ipswich Town <sub>· 未开始</sub>
+- 01-02 23:00 Brentford vs Crystal Palace <sub>· 未开始</sub>
+- ⭐ 01-02 23:00 Liverpool vs Coventry City <sub>· 未开始</sub>
+- 01-02 23:00 Nottingham Forest vs Fulham <sub>· 未开始</sub>
+- 01-02 23:00 Sunderland vs Hull City <sub>· 未开始</sub>
+
+### 🇪🇸 西甲
+
+- ⭐ 01-02 21:00 Rayo Vallecano vs Atlético Madrid <sub>· 未开始</sub>
+- 01-02 23:15 Levante vs Valencia <sub>· 未开始</sub>
+
+### 🇮🇹 意甲
+
+- 01-02 19:30 Cagliari vs Genoa <sub>· 未开始</sub>
+- 01-02 22:00 Fiorentina vs Lazio <sub>· 未开始</sub>
+- 01-02 22:00 Torino vs Venezia <sub>· 未开始</sub>
+
+## ⭐ 重点球队
+
+- 01-02 20:30 Brighton & Hove Albion vs Manchester United <sub>· 曼联</sub>
+- 01-02 23:00 Arsenal vs Ipswich Town <sub>· 阿森纳</sub>
+- 01-02 23:00 Liverpool vs Coventry City <sub>· 利物浦</sub>
+- 01-02 21:00 Rayo Vallecano vs Atlético Madrid <sub>· 马竞</sub>
 
 ---
 
